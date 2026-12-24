@@ -24,6 +24,11 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   title: "Unit Price Calculator",
   description: "Compare price per unit across items",
+  appleWebApp: {
+    capable: true,
+    title: "Unit Price",
+    statusBarStyle: "default",
+  },
 };
 
 export default function RootLayout({

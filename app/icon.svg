@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1D6B4A"/>
+  <!-- Price tag; kept inside the central 80% circle so Android can mask it -->
+  <path transform="rotate(40 256 256)" fill="#F5F4F0" fill-rule="evenodd" d="M232 72a34 34 0 0 1 48 0l70 70a40 40 0 0 1 12 28V376a34 34 0 0 1-34 34H184a34 34 0 0 1-34-34V170a40 40 0 0 1 12-28zM256 104a18 18 0 1 0 0 36a18 18 0 1 0 0-36z"/>
+  <!-- Division sign: price per unit -->
+  <g fill="#1D6B4A">
+    <rect x="158" y="272" width="148" height="32" rx="16"/>
+    <circle cx="232" cy="230" r="22"/>
+    <circle cx="232" cy="346" r="22"/>
+  </g>
+</svg>
