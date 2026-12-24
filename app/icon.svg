@@ -6,41 +6,42 @@
       <feDisplacementMap in="SourceGraphic" scale="7" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <!-- Cosy room corner -->
+  <!-- Wall and table -->
   <rect width="512" height="512" fill="#F6EBD6"/>
-  <path fill="#EFDFC4" d="M0 0H70V352L0 404z"/>
-  <path fill="#DDC9A8" d="M0 404L70 352H512V512H0z"/>
-  <!-- Characters stay inside the central 80% circle so Android can mask it -->
+  <rect y="362" width="512" height="150" fill="#DDC9A8"/>
+  <!-- Artwork stays inside the central 80% circle so Android can mask it -->
   <g filter="url(#p)">
-    <ellipse cx="256" cy="402" rx="158" ry="13" fill="#CBB48F"/>
-    <g stroke="#8F7461" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#8F7461" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round">
       <!-- Bunny -->
-      <path fill="#F3D3CF" d="M142 214c-22-46-24-98-2-102c22-3 32 44 32 92z"/>
-      <path fill="#F3D3CF" d="M184 204c0-48 12-94 34-90c21 5 16 56-6 102z"/>
-      <path fill="#F3D3CF" d="M177 190c-52 0-79 38-85 100c-6 70 10 112 85 112s91-42 85-112c-6-62-33-100-85-100z"/>
-      <!-- Rice ball -->
-      <path fill="#FFFDF6" d="M338 196c-24 0-38 20-54 52c-18 36-34 72-34 104c0 36 22 50 86 50s86-14 86-50c0-32-14-68-32-104c-16-32-28-52-52-52z"/>
-      <path fill="#6F7F6C" d="M274 390V354q0-10 10-10H392q10 0 10 10V390q-20 10-64 10t-64-10z"/>
-      <!-- Price tags -->
-      <path fill="#FFFDF6" d="M168 308q9-7 18 0l24 20q6 6 6 13v42q0 9-9 9h-60q-9 0-9-9v-42q0-7 6-13z"/>
-      <path fill="#F5D98F" d="M328 308q9-7 18 0l24 20q6 6 6 13v42q0 9-9 9h-60q-9 0-9-9v-42q0-7 6-13z"/>
-      <!-- Little paws -->
-      <ellipse cx="136" cy="350" rx="13" ry="10" fill="#F3D3CF"/>
-      <ellipse cx="218" cy="350" rx="13" ry="10" fill="#F3D3CF"/>
-      <ellipse cx="296" cy="350" rx="13" ry="10" fill="#FFFDF6"/>
-      <ellipse cx="378" cy="350" rx="13" ry="10" fill="#FFFDF6"/>
-      <!-- Mouths -->
-      <path fill="none" stroke-width="5" d="M171 270q6 6 12 0M331 272q6 6 12 0"/>
-      <path fill="none" stroke="#C98379" stroke-width="7" d="M187 344c-3-6-21-6-21 3c0 11 23 5 23 16c0 10-20 9-24 2M177 332v48"/>
+      <path fill="#F3D3CF" d="M206 186c-28-46-32-112-6-117c27-4 40 50 40 106z"/>
+      <path fill="#F3D3CF" d="M306 186c28-46 32-112 6-117c-27-4-40 50-40 106z"/>
+      <path fill="#F3D3CF" d="M256 158c-68 0-104 44-112 116c-7 72 14 118 112 118s119-46 112-118c-8-72-44-116-112-116z"/>
+      <path fill="none" stroke-width="5.500" d="M248 257q8 8 16 0"/>
+      <!-- Strawberry shortcake -->
+      <ellipse cx="158" cy="392" rx="66" ry="11" fill="#FFFDF6"/>
+      <path fill="#F7DFA6" d="M108 318h100v66q0 6-6 6h-88q-6 0-6-6z"/>
+      <path fill="none" stroke="#FFFDF6" stroke-width="13" stroke-linecap="butt" d="M112 354h92"/>
+      <path fill="#FFFDF6" d="M108 330q-6-26 16-26h68q22 0 16 26q-8 12-17 0q-8 12-16 0q-9 12-17 0q-8 12-17 0q-8 12-16 0q-9 12-17 0z"/>
+      <path fill="#E58A80" d="M158 306c-18-6-24-20-18-29c7-9 29-9 36 0c6 9 0 23-18 29z"/>
+      <!-- Chocolate cake -->
+      <ellipse cx="354" cy="392" rx="66" ry="11" fill="#FFFDF6"/>
+      <path fill="#C39A78" d="M304 318h100v66q0 6-6 6h-88q-6 0-6-6z"/>
+      <path fill="none" stroke="#F6E3C8" stroke-width="13" stroke-linecap="butt" d="M308 354h92"/>
+      <path fill="#94705A" d="M304 330q-6-26 16-26h68q22 0 16 26q-8 12-17 0q-8 12-16 0q-9 12-17 0q-8 12-17 0q-8 12-16 0q-9 12-17 0z"/>
+      <path fill="#FFFDF6" d="M332 305q-6-16 10-18q2-14 14-14q11 1 11 14q15 2 9 18z"/>
+      <!-- Paws -->
+      <ellipse cx="226" cy="350" rx="17" ry="13" fill="#F3D3CF"/>
+      <ellipse cx="286" cy="350" rx="17" ry="13" fill="#F3D3CF"/>
+      <!-- Price signs -->
+      <rect x="130" y="376" width="56" height="50" rx="9" fill="#FFFDF6"/>
+      <rect x="316" y="376" width="76" height="50" rx="9" fill="#FFFDF6"/>
+      <g fill="none" stroke="#C96F64" stroke-width="5.500">
+        <path d="M166 393c-3-5-17-5-17 2c0 9 19 4 19 13c0 8-16 7-20 1M158 385v33"/>
+        <path d="M346 393c-3-5-17-5-17 2c0 9 19 4 19 13c0 8-16 7-20 1M338 385v33"/>
+        <path d="M378 393c-3-5-17-5-17 2c0 9 19 4 19 13c0 8-16 7-20 1M370 385v33"/>
+      </g>
     </g>
-    <path fill="#DE8F83" d="M337 380c-28-17-24-39-11-39c6 0 9 4 11 8c2-4 5-8 11-8c13 0 17 22-11 39z"/>
-    <g fill="#5E4A3E">
-      <circle cx="139" cy="262" r="7.500"/><circle cx="215" cy="262" r="7.500"/>
-      <circle cx="300" cy="264" r="7.500"/><circle cx="374" cy="264" r="7.500"/>
-    </g>
-    <g fill="#EBA9A0" opacity=".75">
-      <ellipse cx="125" cy="281" rx="13" ry="8"/><ellipse cx="229" cy="281" rx="13" ry="8"/>
-      <ellipse cx="292" cy="284" rx="13" ry="8"/><ellipse cx="382" cy="284" rx="13" ry="8"/>
-    </g>
+    <circle cx="204" cy="246" r="9.500" fill="#5E4A3E"/><circle cx="308" cy="246" r="9.500" fill="#5E4A3E"/>
+    <g fill="#EBA9A0" opacity=".8"><ellipse cx="184" cy="268" rx="16" ry="10"/><ellipse cx="328" cy="268" rx="16" ry="10"/></g>
   </g>
 </svg>
