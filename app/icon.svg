@@ -12,11 +12,17 @@
   <!-- Artwork stays inside the central 80% circle so Android can mask it -->
   <g filter="url(#p)">
     <g stroke="#8F7461" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round">
-      <!-- Bunny -->
-      <path fill="#F3D3CF" d="M206 186c-28-46-32-112-6-117c27-4 40 50 40 106z"/>
-      <path fill="#F3D3CF" d="M306 186c28-46 32-112 6-117c-27-4-40 50-40 106z"/>
-      <path fill="#F3D3CF" d="M256 158c-68 0-104 44-112 116c-7 72 14 118 112 118s119-46 112-118c-8-72-44-116-112-116z"/>
-      <path fill="none" stroke-width="5.500" d="M248 257q8 8 16 0"/>
+      <!-- Pug -->
+      <g transform="translate(30.700 12) scale(.88)" stroke-width="7.400">
+        <path fill="#F1E1C5" d="M256 138C338 138 384 192 396 276C410 372 398 432 256 432C114 432 102 372 116 276C128 192 174 138 256 138Z"/>
+        <path fill="#AD9384" d="M180 160C146 146 104 176 98 222C94 258 124 266 142 242C158 220 160 188 180 160Z"/>
+        <path fill="#AD9384" d="M332 160C366 146 408 176 414 222C418 258 388 266 370 242C354 220 352 188 332 160Z"/>
+        <ellipse cx="256" cy="264" rx="50" ry="38" fill="#CBB3A3" stroke="none"/>
+        <path fill="none" stroke="#CBB3A3" d="M236 204Q256 216 276 204"/>
+        <path fill="none" stroke="#5E4A3E" stroke-width="6.500" d="M243 281Q256 270 269 281"/>
+        <g fill="#5E4A3E" stroke="none"><circle cx="200" cy="240" r="11"/><circle cx="312" cy="240" r="11"/><ellipse cx="256" cy="253" rx="13" ry="9"/></g>
+        <g fill="#EBA9A0" stroke="none" opacity=".8"><ellipse cx="180" cy="270" rx="17" ry="10"/><ellipse cx="332" cy="270" rx="17" ry="10"/></g>
+      </g>
       <!-- Strawberry shortcake -->
       <ellipse cx="158" cy="392" rx="66" ry="11" fill="#FFFDF6"/>
       <path fill="#F7DFA6" d="M108 318h100v66q0 6-6 6h-88q-6 0-6-6z"/>
@@ -30,8 +36,8 @@
       <path fill="#94705A" d="M304 330q-6-26 16-26h68q22 0 16 26q-8 12-17 0q-8 12-16 0q-9 12-17 0q-8 12-17 0q-8 12-16 0q-9 12-17 0z"/>
       <path fill="#FFFDF6" d="M332 305q-6-16 10-18q2-14 14-14q11 1 11 14q15 2 9 18z"/>
       <!-- Paws -->
-      <ellipse cx="226" cy="350" rx="17" ry="13" fill="#F3D3CF"/>
-      <ellipse cx="286" cy="350" rx="17" ry="13" fill="#F3D3CF"/>
+      <ellipse cx="226" cy="350" rx="17" ry="13" fill="#F1E1C5"/>
+      <ellipse cx="286" cy="350" rx="17" ry="13" fill="#F1E1C5"/>
       <!-- Price signs -->
       <rect x="130" y="376" width="56" height="50" rx="9" fill="#FFFDF6"/>
       <rect x="316" y="376" width="76" height="50" rx="9" fill="#FFFDF6"/>
@@ -41,7 +47,5 @@
         <path d="M378 393c-3-5-17-5-17 2c0 9 19 4 19 13c0 8-16 7-20 1M370 385v33"/>
       </g>
     </g>
-    <circle cx="204" cy="246" r="9.500" fill="#5E4A3E"/><circle cx="308" cy="246" r="9.500" fill="#5E4A3E"/>
-    <g fill="#EBA9A0" opacity=".8"><ellipse cx="184" cy="268" rx="16" ry="10"/><ellipse cx="328" cy="268" rx="16" ry="10"/></g>
   </g>
 </svg>
